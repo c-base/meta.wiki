@@ -96,7 +96,7 @@ Danke
 * Standort: c-lab Zoo Kiste
 
 
-## TI Simplelink Launhcpad (WIFI)
+## TI Simplelink Launchpad (WIFI)
 
 * Owner: woodworker
 * Standort: c-lab Zoo Kiste
